@@ -1,0 +1,4 @@
+.DS_Store
+*.docx
+deliverables/
+node_modules/

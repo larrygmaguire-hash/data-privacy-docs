@@ -1,0 +1,25 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "genai-skills",
+  "owner": {
+    "name": "Larry G. Maguire",
+    "email": "larry@genaiskills.io",
+    "url": "https://genaiskills.io"
+  },
+  "metadata": {
+    "description": "GenAI Skills Academy plugins for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "data-privacy-docs",
+      "source": "./",
+      "description": "Drafts GDPR, EU AI Act, ePrivacy, and information security documents for Irish, EU, and UK businesses. Ten document types, greenfield and suggested-edits modes, /privacy slash command.",
+      "category": "productivity",
+      "author": {
+        "name": "Larry G. Maguire",
+        "email": "larry@genaiskills.io",
+        "url": "https://genaiskills.io"
+      }
+    }
+  ]
+}

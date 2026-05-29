@@ -1,0 +1,22 @@
+{
+  "name": "data-privacy-docs",
+  "version": "0.2.0",
+  "description": "Drafts data privacy, GDPR, AI Act, ePrivacy, and information security documents for Irish, EU, and UK businesses. Covers Privacy Policy, Cookie Policy, Employee Privacy Notice, AUP, DSAR Procedure, Breach Response Plan, Retention Schedule, Information Security Policy, DPA Article 28 template, and Complaints Procedure. /privacy slash command included.",
+  "author": {
+    "name": "Larry G. Maguire",
+    "email": "larry@genaiskills.io",
+    "url": "https://genaiskills.io"
+  },
+  "homepage": "https://github.com/larrygmaguire/data-privacy-docs",
+  "license": "MIT",
+  "keywords": [
+    "data-privacy",
+    "gdpr",
+    "ai-act",
+    "eprivacy",
+    "compliance",
+    "ireland",
+    "uk",
+    "drafting"
+  ]
+}
