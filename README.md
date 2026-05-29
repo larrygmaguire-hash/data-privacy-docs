@@ -34,7 +34,7 @@ This is a standard Claude Code plugin. There are three ways to install it.
 Add the marketplace and install the plugin from within Claude Code:
 
 ```
-/plugin marketplace add larrygmaguire/data-privacy-docs
+/plugin marketplace add larrygmaguire-hash/data-privacy-docs
 /plugin install data-privacy-docs@genai-skills
 ```
 
@@ -45,7 +45,7 @@ Restart Claude Code (or reload) when prompted. The `/privacy` command and the `d
 Clone the repo and add it as a local marketplace:
 
 ```
-git clone https://github.com/larrygmaguire/data-privacy-docs.git
+git clone https://github.com/larrygmaguire-hash/data-privacy-docs.git
 ```
 
 Then in Claude Code:
