@@ -1,5 +1,7 @@
 # data-privacy-docs
 
+![data-privacy-docs](assets/brand-card.png)
+
 A Claude Code plugin for drafting data privacy, GDPR, EU AI Act, ePrivacy, and information security documents for Irish, EU, and UK businesses.
 
 Built by Larry Maguire — [GenAI Skills Academy](https://genaiskills.io).
